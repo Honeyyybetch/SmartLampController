@@ -1,0 +1,15 @@
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/app/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+# Л.Р. №7: ключ підпису і паролі не потрапляють у Git
+keystore.properties
+*.jks
+*.keystore
+/app/release/
